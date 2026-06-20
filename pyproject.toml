@@ -1,0 +1,12 @@
+[tool.pyrefly]
+python_version = "3.11"
+ignore_missing_imports = true
+ignore_error_codes = ["missing-import", "missing-module-source"]
+
+[tool.pyright]
+pythonVersion = "3.11"
+pythonPlatform = "Linux"
+typeCheckingMode = "basic"
+reportMissingImports = "none"
+reportMissingModuleSource = "none"
+reportMissingTypeStubs = "none"
